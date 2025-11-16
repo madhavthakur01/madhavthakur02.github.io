@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+:root {
+  /* ---------- Fonts ---------- */
+   --font-heading: "Baloo Bhai 2", sans-serif;
+  --font-body: "Poppins", sans-serif;
+
+  /* font weight */
+  --font-bold:800;
+  --font-normal:300;
+
+  /* Backgroud & colors */
+  --bg-body:#2b0945 ;
+
+  /* buttons */
+  --btn-bg: linear-gradient(to right, #2b0945, #fff,#2b0945);
+  --btn-text: #fff;
+  --btn-font: "Poppins", sans-serif;
+  --btn-radius: 1.5rem;
+  --btn-padding: 0.6rem 2.2rem;
+  --btn-size: 1.1rem;
+  --btn-shadow: 0 2px 8px #0002;
+
+  /* text custom */
+  
+
+}
+
+body {
+  background: var(--bg-body) !important;
+  font-family: var(--font-body) !important;
+  font-weight: var(--font-bold) !important;
+  
+
+}
+.font-body{
+  font-family: var(--font-body);
+  font-weight: var(--font-normal);
+}
+.btn-bg{
+  background-color: var(--btn-bg) !important;
+}
+.text-justify{
+  text-align: justify;
+}
+h1, .h1 {
+  font-family: var(--font-heading) !important;
+  font-weight: var(--font-bold) !important;
+}
+h3, .h3 {
+  font-family: var(--font-heading) !important;
+  font-weight: var(--font-bold) !important;
+}
+.intro{
+   font-size: 7vw;
+    position: relative;
+    top:10vh;
+    left:5vw;
+}
+.sub-intro{
+  font-family: var(--font-body);
+  font-weight: var(--font-normal);
+    position: relative;
+    top:10vh;
+    left:5vw;
+    letter-spacing: 1vw;
+    /* word-spacing: 1vw; */
+}
+.connect {
+  position: relative;
+    top:10vh;
+    left:5vw;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  font-family: var(--btn-body);
+  border: none;
+  transition: background 0.5s;
+}
+
+.connect:hover {
+  background: #fff;
+}
+.cv {
+  position: relative;
+    top:5vh;
+    left:15vw;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  font-family: var(--btn-body);
+  border: none;
+  transition: background 0.5s;
+}
+
+.cv:hover {
+  background: #fff;
+}
+
+.pr-link {
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  font-family: var(--btn-body);
+  border: none;
+  transition: background 0.5s;
+}
+
+.pr-link:hover {
+  background: #fff;
+}
+.btn-text{
+  color: var(--bg-body);
+}
+
+
+
+
+

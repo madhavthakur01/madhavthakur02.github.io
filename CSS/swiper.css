@@ -1,0 +1,174 @@
+:root {
+  /* ---------- Fonts ---------- */
+   --font-heading: "Baloo Bhai 2", sans-serif;
+  --font-body: "Poppins", sans-serif;
+
+  /* font weight */
+  --font-bold:800;
+  --font-normal:300;
+
+  /* Backgroud & colors */
+  --bg-body:#2b0945 ;
+
+  /* buttons */
+  --btn-bg: linear-gradient(to right, #2b0945, #fff,#2b0945);
+  --btn-text: #fff;
+  --btn-font: "Poppins", sans-serif;
+  --btn-radius: 1.5rem;
+  --btn-padding: 0.6rem 2.2rem;
+  --btn-size: 1.1rem;
+  --btn-shadow: 0 2px 8px #0002;
+
+  /* text custom */
+  
+
+}
+swiper-container {
+      width: 60vw;
+      height: 80vh;
+    }
+
+    swiper-slide {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 18px;
+      font-size: 22px;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    swiper-slide:nth-child(1n){
+      background-color: var(--bg-body);
+    }
+    swiper-slide:nth-child(2n){
+      background-color: var(--bg-body);
+    }
+    swiper-slide:nth-child(3n){
+      background-color: var(--bg-body);
+    }
+
+
+    .project-swiper-wrapper {
+  max-width: 380px;
+  margin: auto;
+}
+
+.project-slide-blur {
+  position: relative;
+  border-radius: 2rem;
+  overflow: hidden;
+  min-width: 240px;
+  width: 350px;
+  min-height: 360px;
+  box-shadow: 0 4px 24px white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* .slide-bg-blur {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+height: 100%;
+  object-fit: cover;
+  filter: blur(16px) brightness(0.7) saturate(1.3);
+  z-index: 1;
+} */
+
+.slide-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 70vh;
+  padding: 2rem 1.2rem 1.8rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff !important;
+}
+
+.project-thumb {
+  width: 88px;
+   height: 88px;
+   object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1.2rem;
+  border: 4px solid #fff;
+  box-shadow: 0 2px 16px #2b094540;
+}
+
+.slide-title {
+     font-size: 1.5rem;
+     font-weight: 700;
+     margin-bottom: 0.4rem;
+ }
+.slide-desc {
+     font-size: 1rem;
+     font-family: var(--font-body);
+     font-weight: var(--font-normal);
+     text-align: justify;
+     margin-bottom: 0.8rem;
+    }
+
+.tech-stack {
+  font-size: 0.96rem;
+  color: #2b0945;
+   background: #fff;
+  border-radius: 7px;
+   padding: 3px 16px;
+  margin-bottom: 1.1rem;
+  letter-spacing: 1px;
+   display: inline-block;
+}
+
+.btn-rounded.btn.connect {
+  border-radius: 40px;
+  background: linear-gradient(to right, #2b0945, #fff);
+  color: #2b0945; font-weight: 600;
+  box-shadow: 0 2px 8px #2b094540;
+  transition: background 0.3s, color 0.3s;
+}
+
+.btn-rounded.btn.connect:hover {
+  background: linear-gradient(to right, #fff, #2b0945);
+  color: #fff;
+}
+
+
+@media (max-width: 576px) {
+  .project-swiper-wrapper {
+    max-width: 94vw;
+    min-width: 230px;
+  }
+  .project-slide-blur{
+    width: 300px;
+  }
+}
+
+.project-swiper-wrapper,
+.swiper-container,
+.swiper-slide {
+  max-width: 380px;
+  width: 100%;
+  margin: auto;
+  border-radius: 2rem;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.swiper-container {
+  min-height: 400px;
+}
+
+@media (max-width: 576px) {
+  .project-swiper-wrapper,
+  .swiper-container,
+  .project-slide-blur {
+    max-width: 98vw;
+  }
+}
+
+
